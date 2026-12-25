@@ -1,0 +1,17 @@
+{
+  "name": "Aesthetica",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EhuG",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/aesthetica-arm32.so",
+  "file64": "VST/aesthetica-arm64.so",
+  "description": "16 one-knob creative effects (mallsoft, cassette, VHS, glitch, dream shimmer...) with a Link mode to chain them.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
